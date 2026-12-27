@@ -1,0 +1,48 @@
+jQuery Learning Roadmap
+1. jQuery Fundamentals
+    1. What is jQuery?
+    2. How to include jQuery (CDN)
+    3. jQuery Syntax
+    4. $() Selector
+    5. DOM Ready $(document).ready()
+    2. DOM Manipulation
+    6. Get & Set Content (text(), html(), val())
+    7. Get & Set Attributes (attr(), removeAttr())
+    8. CSS Manipulation (css())
+    9. Class Manipulation (addClass(), removeClass(), toggleClass())
+    10. Element Manipulation (append(), prepend(), remove(), empty())
+
+3. DOM Traversing
+    11. Parent (parent(), parents())
+    12. Children (children(), find())
+    13. Siblings (siblings(), next(), prev())
+    14. Filtering (first(), last(), eq(), filter(), not())
+
+4. Events
+    15. click()
+    16. dblclick()
+    17. mouseenter() / mouseleave()
+    18. hover()
+    19. on() / off()
+    20. Event Delegation
+
+5. Effects & Animation
+    21. hide() / show()
+    22. toggle()
+    23. fadeIn() / fadeOut()
+    24. slideUp() / slideDown()
+    25. animate()
+    26. stop()
+
+6. AJAX
+    27. $.ajax()
+    28. $.get()
+    29. $.post()
+    30. $.getJSON()
+
+7. Advanced
+    31. jQuery Chaining
+    32. jQuery Each ($.each())
+    33. jQuery Data (data())
+    34. jQuery Plugins
+    35. Form Handling
